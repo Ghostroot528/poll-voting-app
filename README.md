@@ -1,24 +1,35 @@
-# README
+# 🗳 Poll Voting App
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+A modern Poll Voting Application built using Ruby on Rails with clean UI and interactive voting system.
 
-Things you may want to cover:
+---
 
-* Ruby version
+## 🚀 Features
 
-* System dependencies
+- Create polls with multiple options  
+- Vote on polls  
+- Real-time vote count  
+- Delete polls  
+- Clean centered UI with animations  
 
-* Configuration
+---
 
-* Database creation
+## 🛠 Tech Stack
 
-* Database initialization
+- Ruby on Rails  
+- HTML, CSS  
+- SQLite  
 
-* How to run the test suite
+---
 
-* Services (job queues, cache servers, search engines, etc.)
+## 📌 Future Improvements
 
-* Deployment instructions
+- User authentication  
+- Prevent duplicate voting  
+- Add vote percentage bars  
 
-* ...
+---
+
+## 💡 Author
+
+Ghost 💀
