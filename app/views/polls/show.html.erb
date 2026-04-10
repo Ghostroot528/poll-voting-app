@@ -1,0 +1,14 @@
+<div class="container">
+  <h1><%= @poll.question %></h1>
+
+  <% @poll.options.each do |option| %>
+    <p>
+      <strong><%= option.name %></strong><br>
+      Votes: <%= option.votes || 0 %><br>
+
+      <%= button_to "Vote", vote_poll_path(@poll, option_id: option.id), method: :post %>
+    </p>
+  <% end %>
+
+  <%= link_to "Back", root_path %>
+</div>

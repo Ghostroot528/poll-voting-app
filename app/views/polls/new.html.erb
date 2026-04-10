@@ -1,0 +1,20 @@
+<div class="container">
+  <h1>Create Poll</h1>
+
+  <%= form_with model: @poll do |f| %>
+    <p>
+      <%= f.label :question %><br>
+      <%= f.text_field :question %>
+    </p>
+
+    <h3>Options</h3>
+
+    <%= f.fields_for :options do |o| %>
+      <p>
+        <%= o.text_field :name %>
+      </p>
+    <% end %>
+
+    <%= f.submit "Create Poll" %>
+  <% end %>
+</div>
